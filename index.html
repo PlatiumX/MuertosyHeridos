@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Muertos y Heridos</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"/>
+</head>
+
+<body>
+
+    
+    <section id="Juego">
+        <input type="text" id="números" placeholder="Ingresa tu número" maxlength="4" autocomplete="off"><br>
+        <button id="Ingresar">Ingresar</button>
+
+        <table id="tabla">
+            <thead>
+                <tr>
+                    <th>Número de <span id="miNombre"></span>:</th>
+                    <th>Número de Brayan:</th>
+                    <th>Número de Teto:</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td id="areaMiNumero"></td>
+                    <td id="areaNumeroPlayer"></td>
+                    <td id="areaNumeroPlayer2"></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="RegistrarPlayer">
+
+        <input type="text" id="Registrar" placeholder="Ingresa tu nombre.">
+        <input type="text" id="contraseña" placeholder="Ingresa tu contraseña.">
+        
+        <button id="ingresarNombre">Guardar perfil</button>
+    </section>
+
+<section id="content">
+
+    <section id="inicio">
+        <h1>Muertos y Heridos</h1>
+
+        <div id="botonera">
+            <button id="iniciar">Iniciar  Juego</button>
+
+            <button id="InstruccionesLogo" class="material-symbols-outlined">question_mark</button>
+        </div>
+
+        <h2 id="Instrucciones">
+            Instrucciones:<br>
+            1. Se ingresa un número de 4 dígitos.<br>
+            2. No puede comenzar con cero (0).<br>
+            3. No se pueden repetir números.<br>
+            4. No puede haber números consecutivos ascendentes.
+        </h2>
+    </section>
+
+    <section id="configDes">
+
+        <button id="config" class="material-symbols-outlined">settings</button>
+        
+        <div id="configBtns">
+            <button id="editar">
+                Editar Perfil
+                <span class="material-symbols-outlined" id="editarSimbol">edit</span>
+            </button>
+            <button id="colores">
+                Resaltar 
+                <span class="material-symbols-outlined" id="resaltarSimbol">format_ink_highlighter</span>
+            </button>
+            <button id="apuntes">
+                Notas
+                <span class="material-symbols-outlined" id="notesSimbol">edit_note</span>
+            </button>
+            <button id="OnOffOpciones">
+                <span class="material-symbols-outlined" id="activarSimbol">toggle_on</span>
+                <span class="material-symbols-outlined" id="desativarSimbol">toggle_off</span>
+            </button>
+        </div>
+
+    </section>
+
+    <section id="editarPlayer">
+
+        <input type="text" id="editarPlayerInput" placeholder="Edita tu nombre">
+        
+        <button id="editarBtn">Editar perfil</button>
+    </section>
+
+</section>
+</body>
+</html>
